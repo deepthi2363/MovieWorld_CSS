@@ -1,0 +1,398 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.main {
+    display: flex;
+    flex-direction: column;
+}
+.banner{
+    position: relative;
+}
+.ban{
+    height: 100vh;
+    width: 99vw;
+}
+/* ✅ Navbar layout base */
+.navbarrr {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 20px;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffb400 !important;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 1.1rem;
+  margin: 0 8px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffb400 !important;
+}
+
+/* ✅ Search styling */
+form.d-flex {
+  margin-left: auto;
+}
+
+form.d-flex input {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+}
+
+form.d-flex input::placeholder {
+  color: #ccc;
+}
+
+form.d-flex button {
+  color: white;
+  border-color: #ffb400;
+}
+
+form.d-flex button:hover {
+  background-color: #ffb400;
+  color: black;
+}
+
+/* ✅ Responsive (same for tablets & phones) */
+@media (max-width: 992px) {
+  /* make navbar flexible and clean */
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  /* center the brand */
+  .navbar-brand {
+    font-size: 1.6rem;
+  }
+
+  /* stack search bar below menu */
+  form.d-flex {
+    width: 100%;
+    margin: 10px 0;
+    justify-content: center;
+  }
+
+  form.d-flex input {
+    width: 70%;
+    font-size: 1rem;
+  }
+
+  form.d-flex button {
+    margin-left: 5px;
+  }
+
+  /* make links readable in collapsed menu */
+  .navbar-nav .nav-link {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .navbar-nav {
+    background: rgba(0, 0, 0, 0.95);
+    padding: 15px 0;
+    border-radius: 6px;
+  }
+}
+.aboutmatter {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 90%;
+  padding: 0 20px;
+}
+
+.aboutmatter p {
+  margin: 10px 0;
+  line-height: 1.3;
+}
+
+
+.whatweoffer {
+  font-size: 36px;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.frmhe {
+  font-size: 20px;
+  margin-bottom: 40px;
+  color: lightgoldenrodyellow;
+}
+
+.circle-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2vw;
+}
+
+.imagecir {
+  text-align: center;
+}
+
+.imagecir img {
+  border-radius: 100%;
+  height: 45vh;
+  width: 20vw;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagecir img:hover {
+  transform: scale(1.3); 
+  opacity: 0.5;
+}
+
+.overtxt {
+  border-radius: 50%;
+  padding: 20px;
+  background: lightslategray;
+  color: #fff;
+  font-size: 18px;
+  opacity: 0;
+  transition: all 2s ease;
+}
+
+.imagecir:hover .overtxt {
+  opacity: 1;
+  z-index: 2;
+}
+.img1 {
+  animation: imgg1 1s ease-out;
+  animation-delay: 1.5s;
+}
+.img2 {
+  animation: imgg2 1s ease-out;
+  animation-delay: 1.5s;
+}
+.img3 {
+  animation: imgg2 1s ease-out;
+  animation-delay: 1.5s;
+}
+.img4 {
+  animation: imgg4 1s ease-out;
+  animation-delay: 1.5s;
+}
+
+@keyframes imgg1 {
+  0%{
+    transform: translateX(500px);
+  }
+  100%{
+    transform: translateX(0px);
+  }
+}
+@keyframes imgg2 {
+  0%{
+    transform: translateY(400px);
+  }
+  100%{
+    transform: translateX(0px);
+  }
+}
+
+@keyframes imgg4 {
+  0%{
+    transform: translateX(-500px);
+  }
+  100%{
+    transform: translateX(0px);
+  }
+}
+
+@media (max-width: 768px) {
+  .circle-container {
+    flex-direction: column; 
+    gap: 25px;
+  }
+
+  .imagecir img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .whatweoffer {
+    font-size: 28px;
+  }
+}
+
+
+.phonemain {
+  display: flex;
+  height: 100vh;
+  width: 99vw;
+  /* border: 2px solid red; */
+  flex-direction: row;
+}
+
+.child-1 {
+  position: relative; 
+  /* border: 2px solid; */
+  height: 100%;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  position: absolute;
+  height: 55vh; 
+  width: 55vh;
+  border-radius: 50%;
+  background: radial-gradient(circle, #555, #222);
+  z-index: -1;
+}
+
+.phone-img {
+  position: relative;
+  height: 75vh; 
+}
+
+
+.child-2{
+  width: 60vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 5vw;
+  /* border: 2px solid;s */
+  animation: abcd 2s ease;
+  animation-delay: 4s;
+}
+
+@keyframes abcd {
+  0% {
+    transform: translateX(500px) scale(0.5);
+    opacity: 0; 
+    display: none;
+  }
+
+  60% {
+    transform: translateX(-50px) scale(1.1); 
+    opacity: 1;
+    /* display: none; */
+  }
+
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+
+
+.footer {
+  width: 100%;
+  background-color: #424447;
+  display: flex;
+  flex-wrap: wrap; /* ✅ allows auto wrapping */
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 20px;
+  color: #adb3af;
+  box-sizing: border-box;
+}
+
+.logo {
+  flex: 1 1 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.footercol {
+  flex: 1 1 180px; /* flexible width */
+  min-width: 150px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.footercol h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footercol p {
+  margin: 6px 0;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footercol p:hover {
+  color: #ffb400;
+}
+
+/* ✅ Single breakpoint — applies to both tablet & mobile */
+@media (max-width: 992px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo {
+    padding: 10px 0;
+  }
+
+  .footercol {
+    width: 90%;
+    padding-top: 25px;
+  }
+
+  .footercol h4 {
+    font-size: 16px;
+  }
+
+  .footercol p {
+    font-size: 14px;
+  }
+}
+
+
+.contact{
+  background-color: #424447;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  font-size: 17px;
+  padding: 30px;
+}
+
+.icons{
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  
+}
+.contact p:hover {
+  color: #ffb400;
+}
+.icons .bi:hover {
+  color: #ffb400;
+  cursor: pointer;
+}
